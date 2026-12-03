@@ -4,7 +4,7 @@ export function buildManifestJson(variant: ExtensionVariant): string {
   const manifest = {
     manifest_version: 3,
     name: 'DEAT Loader',
-    version: '1.7.1',
+    version: '2.0',
     description:
       variant === 'webrequest'
         ? 'Flight-loading preview and manifest approval assistant for DEAT Airlines on Pilops.'
@@ -703,7 +703,7 @@ export function buildReadmeTxt(variant: ExtensionVariant): string {
 - Tokens remain in chrome.storage.session (TRUSTED_CONTEXTS only) and are attached exclusively
   to requests sent to https://apiv2.pilops.com. Session storage clears when Chrome closes.`;
 
-  return `DEAT LOADER 1.7.1 - LOCAL CHROME EXTENSION
+  return `DEAT LOADER 2.0 - LOCAL CHROME EXTENSION
 
 INSTALL
 1. Extract this ZIP into a clean folder on your computer.

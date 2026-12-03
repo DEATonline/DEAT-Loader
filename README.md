@@ -12,7 +12,7 @@ A Manifest V3 Chrome extension for **DEAT Airlines** pilots on [Pilops](https://
 
 ## Installing the Extension (Pilots)
 
-1. Download the latest release ZIP (`deat-loader-v1.7.1-standard.zip`) from **Releases** and extract it to a folder on your computer.
+1. Download the latest release ZIP (`deat-loader-v2.0-standard.zip`) from **Releases** and extract it to a folder on your computer.
 2. Open Chrome and navigate to `chrome://extensions`.
 3. Enable **Developer mode** in the top-right corner.
 4. Click **Load unpacked** and select the extracted extension folder (the folder containing `manifest.json`).

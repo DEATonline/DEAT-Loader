@@ -271,7 +271,7 @@ export default function App() {
                 </div>
                 <div>
                   <p className="font-tech text-[11px] font-semibold tracking-[0.04em] text-white/85">
-                    Manifest V3 · v1.7.1 · Live DEAT Global Route Network · apiv2.pilops.com
+                    Manifest V3 · v2.0 · Live DEAT Global Route Network · apiv2.pilops.com
                   </p>
                   <h1
                     className="mt-0.5 text-[22px] font-bold tracking-[-0.02em] text-white"

@@ -215,7 +215,7 @@ export function getExtensionFiles(variant: ExtensionVariant): ExtensionFileEntry
       language: 'text',
       statusLabel: 'Updated',
       summary:
-        'Updated to v1.7.1: one-click contract loading directly from the Load button and removed idle bottom status notices.',
+        'Updated to v2.0: one-click contract loading directly from the Load button and removed idle bottom status notices.',
       content: readme,
       byteSize: utf8ByteLength(readme),
       lineCount: countLines(readme),
@@ -277,8 +277,8 @@ export async function downloadExtensionZip(variant: ExtensionVariant): Promise<s
   const zip = new JSZip();
   const folderName =
     variant === 'webrequest'
-      ? 'deat-loader-v1.7.1-standard'
-      : 'deat-loader-v1.7.1-manual-only';
+      ? 'deat-loader-v2.0-standard'
+      : 'deat-loader-v2.0-manual-only';
 
   const rootFolder = zip.folder(folderName);
   if (!rootFolder) {
