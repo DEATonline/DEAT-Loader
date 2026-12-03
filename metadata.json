@@ -1,0 +1,6 @@
+{
+  "name": "Pilops DEAT Load Helper — Clean Extension Workbench",
+  "description": "Audited, cleanly rewritten Manifest V3 source code and downloadable package for the Pilops DEAT Load Helper Chrome extension.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
