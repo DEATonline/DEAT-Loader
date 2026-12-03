@@ -3352,11 +3352,21 @@ summary {
       .trim();
   }
 
+  function normalizeControlLabel(label) {
+    return String(label || '')
+      .normalize('NFD')
+      .replace(/[\\u0300-\\u036f]/g, '');
+  }
+
   function isInsidePagination(element) {
     const nav = element.closest('nav, [role="navigation"], .pagination, [class*="pagination" i]');
     if (nav) {
-      const label = String(nav.getAttribute('aria-label') || '').toLowerCase();
-      if (label.includes('pagination') || /pagination/i.test(nav.className || '')) {
+      const label = normalizeControlLabel(nav.getAttribute('aria-label')).toLowerCase();
+      if (
+        label.includes('pagination') ||
+        label.includes('paginacao') ||
+        /pagination/i.test(nav.className || '')
+      ) {
         return true;
       }
     }
@@ -3414,12 +3424,16 @@ summary {
     const forwardFallbackCandidates = [];
 
     for (const el of controls) {
-      const label = getControlLabel(el);
-      if (/^(?:←|‹|<)?\\s*back\\s*$/i.test(label)) {
+      const label = normalizeControlLabel(getControlLabel(el));
+      if (/^(?:←|‹|<)?\\s*(?:back|voltar)\\s*$/i.test(label)) {
         backCandidates.push(el);
-      } else if (/^\\s*next\\s*(?:→|›|>)?$/i.test(label)) {
+      } else if (/^\\s*(?:next|proximo|proxima|avancar|seguinte)\\s*(?:→|›|>)?$/i.test(label)) {
         nextCandidates.push(el);
-      } else if (/^\\s*(?:continue|start flight|dispatch|finish|confirm flight|proceed)\\s*(?:→|›|>)?$/i.test(label)) {
+      } else if (
+        /^\\s*(?:continue|start flight|dispatch|finish|confirm flight|proceed|continuar|iniciar voo|despachar|finalizar|concluir|confirmar voo|prosseguir)\\s*(?:→|›|>)?$/i.test(
+          label
+        )
+      ) {
         forwardFallbackCandidates.push(el);
       }
     }
