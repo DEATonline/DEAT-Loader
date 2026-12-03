@@ -12,7 +12,7 @@ A Manifest V3 Chrome extension for **DEAT Airlines** pilots on [Pilops](https://
 
 ## Installing the Extension (Pilots)
 
-1. Download the latest release ZIP (`deat-loader-v1.7.1-standard.zip`) from **Releases** (or export it using the local builder below) and extract it to a folder on your computer.
+1. Download the latest release ZIP (`deat-loader-v1.7.1-standard.zip`) from **Releases** and extract it to a folder on your computer.
 2. Open Chrome and navigate to `chrome://extensions`.
 3. Enable **Developer mode** in the top-right corner.
 4. Click **Load unpacked** and select the extracted extension folder (the folder containing `manifest.json`).
@@ -23,17 +23,6 @@ A Manifest V3 Chrome extension for **DEAT Airlines** pilots on [Pilops](https://
 > - **Standard build** uses Chrome's native `webRequest` API scoped strictly to `https://pilops.com` → `https://apiv2.pilops.com/*` so you don't have to paste your token manually.
 > - **Manual Token Only build** removes `webRequest` completely and only requires `storage` permission if you prefer pasting your token in the toolbar popup.
 > - Your session token is stored only in `chrome.storage.session` (cleared automatically when Chrome closes) and is sent exclusively to `https://apiv2.pilops.com`.
-
-## Building the Extension Packages Locally
-
-This repository contains the local React + Vite package builder used to inspect and export both Chrome extension ZIP variants.
-
-```bash
-npm install
-npm run dev
-```
-
-Open `http://localhost:3000` in your browser and click **Download Standard ZIP** or **Download Manual-Only ZIP**.
 
 ## License
 
